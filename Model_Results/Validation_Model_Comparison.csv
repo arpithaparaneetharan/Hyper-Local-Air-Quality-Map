@@ -1,0 +1,7 @@
+Model,Validation_MAE
+Persistence,0.5595
+Linear Regression,0.669
+Random Forest,1.126
+XGBoost,1.458
+Ridge without weather,0.7214
+Ridge with weather,0.7144
